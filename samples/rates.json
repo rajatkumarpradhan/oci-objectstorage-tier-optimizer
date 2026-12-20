@@ -1,0 +1,5 @@
+{
+  "storage": { "Standard": 0.0255, "InfrequentAccess": 0.01, "Archive": 0.0026 },
+  "retrieval": { "Standard": 0.0, "InfrequentAccess": 0.01, "Archive": 0.03 },
+  "minimum_billable_object_kb": 128
+}
