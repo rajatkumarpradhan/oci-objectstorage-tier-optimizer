@@ -1,0 +1,9 @@
+bucket,storage_class,size_gb,objects,accesses_last_30d
+audit-logs-archive,Standard,2400,180000,0
+release-artifacts,Standard,850,2400,1
+customer-exports,Standard,120,600000,45
+backup-nightly,InfrequentAccess,5100,9000,0
+tiny-state-files,Standard,40,900000,2
+legal-hold,Standard,300,1500,0
+app-cache,Standard,0.4,12,900
+mystery-bucket,Glacier,75,800,0
