@@ -1,0 +1,9 @@
+# Copy to terraform.tfvars and fill in values from your own tenancy.
+tenancy_ocid             = "ocid1.tenancy.oc1..example"
+region                   = "ap-mumbai-1"
+compartment_id           = "ocid1.compartment.oc1..example"
+object_storage_namespace = "examplenamespace"
+
+bucket_name             = "audit-logs-archive"
+ia_transition_days      = 30
+archive_transition_days = 90
